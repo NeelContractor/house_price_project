@@ -29,7 +29,7 @@ house_price_project/
 ├── data/
 │   ├── train.csv
 │   └── test.csv
-├── notebook.ipynb        # EDA + modeling walkthrough
+├── main.ipynb        # EDA + modeling walkthrough
 ├── app.py                # Streamlit web app
 ├── house_price_model.pkl # Trained model
 ├── model_columns.json    # Feature column names
