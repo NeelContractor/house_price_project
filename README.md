@@ -44,8 +44,8 @@ house_price_project/
 **1. Clone the repo**
 
 ```bash
-git clone https://github.com/your-username/house-price-prediction.git
-cd house-price-prediction
+git clone https://github.com/NeelContractor/house_price_project.git
+cd house_price_project
 ```
 
 **2. Install dependencies**
